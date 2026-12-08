@@ -39,3 +39,8 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision 2026-12-08: the 1-280 char gate is the binding constraint, so the
+# formula stays telegraphic — candidate A (272 chars) was chosen over B
+# (277 chars) for the stronger money hook ('$0→$X?') and the word-by-word
+# caption system; the entry text itself is unchanged by this revision.
